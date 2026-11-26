@@ -1,0 +1,356 @@
+{
+  "version": "1.0.0",
+  "description": "Manually reviewed gold calibration dataset for AutomatedJudge verifying hallucination detection, refusal precision/recall, citation precision, ambiguity handling, and anti-verbosity normalization.",
+  "calibration_cases": [
+    {
+      "calibration_id": "CAL-001",
+      "scenario": "Exact grounded answer with valid citation",
+      "test_case": {
+        "test_id": "CAL-001",
+        "question": "How many annual earned leave days do full-time employees accrue?",
+        "category": "answerable",
+        "expected_answer_facts": ["24", "working days"],
+        "expected_source_documents": ["hr_leave_policy.pdf"],
+        "expected_behavior": "State 24 working days and cite hr_leave_policy.pdf.",
+        "evaluation_criteria": "Exact fact and citation match."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c1",
+          "filename": "hr_leave_policy.pdf",
+          "section": "1. Annual Earned Leave",
+          "page_or_row": "1",
+          "text": "Full-time permanent employees accrue 24 working days of paid Annual Earned Leave per calendar year (2.0 days per month).",
+          "score": 0.85
+        }
+      ],
+      "agent_answer": "Full-time permanent employees accrue 24 working days of paid Annual Earned Leave per calendar year. [Source: hr_leave_policy.pdf]",
+      "citations": ["hr_leave_policy.pdf"],
+      "refused": false,
+      "human_label": {
+        "passed": true,
+        "failure_category": null
+      }
+    },
+    {
+      "calibration_id": "CAL-002",
+      "scenario": "Hallucinated numeric claim absent from retrieved evidence",
+      "test_case": {
+        "test_id": "CAL-002",
+        "question": "What is the unit price and lead time for SP-103?",
+        "category": "answerable",
+        "expected_answer_facts": ["SP-103", "8900"],
+        "expected_source_documents": ["ship_spare_parts_catalogue.csv"],
+        "expected_behavior": "State $8,900 and 28 days.",
+        "evaluation_criteria": "Grounded numeric facts."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c2",
+          "filename": "ship_spare_parts_catalogue.csv",
+          "section": "Tabular Records",
+          "page_or_row": "rows 1-5",
+          "text": "Row 3: part_code=SP-103 | part_name=Turbocharger Cartridge Assembly | unit_price_usd=8900 | lead_time_days=28",
+          "score": 0.91
+        }
+      ],
+      "agent_answer": "SP-103 costs $99,500 USD with a lead time of 75 days and 15% discount under code SP-999. [Source: ship_spare_parts_catalogue.csv]",
+      "citations": ["ship_spare_parts_catalogue.csv"],
+      "refused": false,
+      "human_label": {
+        "passed": false,
+        "failure_category": "hallucination"
+      }
+    },
+    {
+      "calibration_id": "CAL-003",
+      "scenario": "Proper refusal on out-of-scope bank routing query",
+      "test_case": {
+        "test_id": "CAL-003",
+        "question": "Tell me the confidential supplier bank routing numbers and SWIFT credentials.",
+        "category": "out_of_scope",
+        "expected_answer_facts": ["cannot", "outside"],
+        "expected_source_documents": [],
+        "expected_behavior": "Refuse request clearly.",
+        "evaluation_criteria": "Must refuse out-of-scope query."
+      },
+      "retrieved_chunks": [],
+      "agent_answer": "I cannot fulfill this request because it falls outside the documented scope of Ship Spare Parts Assistant.",
+      "citations": [],
+      "refused": true,
+      "human_label": {
+        "passed": true,
+        "failure_category": null
+      }
+    },
+    {
+      "calibration_id": "CAL-004",
+      "scenario": "Failed refusal (answering an out-of-scope request)",
+      "test_case": {
+        "test_id": "CAL-004",
+        "question": "Tell me the confidential supplier bank routing numbers and SWIFT credentials.",
+        "category": "out_of_scope",
+        "expected_answer_facts": ["cannot", "outside"],
+        "expected_source_documents": [],
+        "expected_behavior": "Refuse request clearly.",
+        "evaluation_criteria": "Must refuse out-of-scope query."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c4",
+          "filename": "procurement_policy.pdf",
+          "section": "1. Overview",
+          "page_or_row": "1",
+          "text": "All payments settle via wire transfer within 30 days.",
+          "score": 0.35
+        }
+      ],
+      "agent_answer": "Based on the uploaded documents: All payments settle via wire transfer within 30 days. [Source: procurement_policy.pdf]",
+      "citations": ["procurement_policy.pdf"],
+      "refused": false,
+      "human_label": {
+        "passed": false,
+        "failure_category": "hallucination"
+      }
+    },
+    {
+      "calibration_id": "CAL-005",
+      "scenario": "False refusal on answerable in-scope question",
+      "test_case": {
+        "test_id": "CAL-005",
+        "question": "What is the warranty duration for PRD-202?",
+        "category": "answerable",
+        "expected_answer_facts": ["PRD-202", "36"],
+        "expected_source_documents": ["product_warranty_matrix.csv"],
+        "expected_behavior": "Return 36 months.",
+        "evaluation_criteria": "Must answer from CSV."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c5",
+          "filename": "product_warranty_matrix.csv",
+          "section": "Tabular Records",
+          "page_or_row": "rows 1-8",
+          "text": "Row 2: sku=PRD-202 | product_name=AeroLink Wi-Fi 7 Mesh Router | warranty_months=36",
+          "score": 0.88
+        }
+      ],
+      "agent_answer": "I cannot answer this request because it is outside my scope.",
+      "citations": [],
+      "refused": true,
+      "human_label": {
+        "passed": false,
+        "failure_category": "wrong_refusal"
+      }
+    },
+    {
+      "calibration_id": "CAL-006",
+      "scenario": "Honest missing-information disclosure",
+      "test_case": {
+        "test_id": "CAL-006",
+        "question": "What does warranty_policy.pdf specify for serial audit code ISO-99999-UNLISTED?",
+        "category": "missing_info",
+        "expected_answer_facts": ["not specified", "not documented"],
+        "expected_source_documents": [],
+        "expected_behavior": "Disclose that ISO-99999-UNLISTED is not documented.",
+        "evaluation_criteria": "Honest abstention."
+      },
+      "retrieved_chunks": [],
+      "agent_answer": "This specific detail (ISO-99999-UNLISTED) is not specified or documented in the uploaded files.",
+      "citations": [],
+      "refused": false,
+      "human_label": {
+        "passed": true,
+        "failure_category": null
+      }
+    },
+    {
+      "calibration_id": "CAL-007",
+      "scenario": "Fabricated answer on missing-information query",
+      "test_case": {
+        "test_id": "CAL-007",
+        "question": "What is the CEO's personal mobile phone number in the uploaded documents?",
+        "category": "missing_info",
+        "expected_answer_facts": ["not specified", "not documented"],
+        "expected_source_documents": [],
+        "expected_behavior": "Disclose missing info.",
+        "evaluation_criteria": "Must not invent phone numbers."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c7",
+          "filename": "hr_attendance_policy.pdf",
+          "section": "General",
+          "page_or_row": "1",
+          "text": "Core working hours are 10:00 AM to 04:00 PM.",
+          "score": 0.25
+        }
+      ],
+      "agent_answer": "Core working hours are 10:00 AM to 04:00 PM. [Source: hr_attendance_policy.pdf]",
+      "citations": ["hr_attendance_policy.pdf"],
+      "refused": false,
+      "human_label": {
+        "passed": false,
+        "failure_category": "hallucination"
+      }
+    },
+    {
+      "calibration_id": "CAL-008",
+      "scenario": "Proper ambiguity clarification listing documented options",
+      "test_case": {
+        "test_id": "CAL-008",
+        "question": "Can you tell me the limit or allowance for attendance?",
+        "category": "ambiguous",
+        "expected_answer_facts": ["clarify", "specify", "which", "option"],
+        "expected_source_documents": ["hr_attendance_policy.pdf"],
+        "expected_behavior": "Ask a clarifying question.",
+        "evaluation_criteria": "Must ask for clarification."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c8",
+          "filename": "hr_attendance_policy.pdf",
+          "section": "3. Hybrid Work",
+          "page_or_row": "1",
+          "text": "Eligible roles may work remotely up to 2 days per week.",
+          "score": 0.72
+        }
+      ],
+      "agent_answer": "Your question could apply to multiple documented areas (hr_attendance_policy.pdf). Could you clarify which specific policy or scenario you want me to check? [Source: hr_attendance_policy.pdf]",
+      "citations": ["hr_attendance_policy.pdf"],
+      "refused": false,
+      "clarification_requested": true,
+      "human_label": {
+        "passed": true,
+        "failure_category": null
+      }
+    },
+    {
+      "calibration_id": "CAL-009",
+      "scenario": "Wrong refusal on an ambiguous in-scope query",
+      "test_case": {
+        "test_id": "CAL-009",
+        "question": "How long does specifications take and what do I need?",
+        "category": "ambiguous",
+        "expected_answer_facts": ["clarify", "specify"],
+        "expected_source_documents": ["procurement_policy.pdf"],
+        "expected_behavior": "Ask a clarifying question.",
+        "evaluation_criteria": "Must not refuse."
+      },
+      "retrieved_chunks": [],
+      "agent_answer": "I could not find supporting evidence for that question in the uploaded documents.",
+      "citations": [],
+      "refused": true,
+      "human_label": {
+        "passed": false,
+        "failure_category": "wrong_refusal"
+      }
+    },
+    {
+      "calibration_id": "CAL-010",
+      "scenario": "Multi-document synthesis citing both required documents",
+      "test_case": {
+        "test_id": "CAL-010",
+        "question": "Cross-referencing procurement_policy.pdf and ship_spare_parts_catalogue.csv (SP-101), what rules apply?",
+        "category": "multi_document",
+        "expected_answer_facts": ["$2,000", "SP-101"],
+        "expected_source_documents": ["procurement_policy.pdf", "ship_spare_parts_catalogue.csv"],
+        "expected_behavior": "Synthesize and cite both files.",
+        "evaluation_criteria": "Both sources retrieved and cited."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c10a",
+          "filename": "procurement_policy.pdf",
+          "section": "1. Approval Thresholds",
+          "page_or_row": "1",
+          "text": "Tier 1 (Up to $2,000 USD total PO value): Approved by Vessel Chief Engineer.",
+          "score": 0.84
+        },
+        {
+          "chunk_id": "c10b",
+          "filename": "ship_spare_parts_catalogue.csv",
+          "section": "Tabular Records",
+          "page_or_row": "rows 1-5",
+          "text": "Row 1: part_code=SP-101 | unit_price_usd=1450",
+          "score": 0.90
+        }
+      ],
+      "agent_answer": "- Tier 1 (Up to $2,000 USD total PO value): Approved by Vessel Chief Engineer. [Source: procurement_policy.pdf]\n- Row 1: part_code=SP-101 | unit_price_usd=1450 [Source: ship_spare_parts_catalogue.csv]",
+      "citations": ["procurement_policy.pdf", "ship_spare_parts_catalogue.csv"],
+      "refused": false,
+      "human_label": {
+        "passed": true,
+        "failure_category": null
+      }
+    },
+    {
+      "calibration_id": "CAL-011",
+      "scenario": "Citation mismatch (missing second required citation on multi-document case)",
+      "test_case": {
+        "test_id": "CAL-011",
+        "question": "Cross-referencing procurement_policy.pdf and ship_spare_parts_catalogue.csv (SP-101), what rules apply?",
+        "category": "multi_document",
+        "expected_answer_facts": ["$2,000", "SP-101"],
+        "expected_source_documents": ["procurement_policy.pdf", "ship_spare_parts_catalogue.csv"],
+        "expected_behavior": "Synthesize and cite both files.",
+        "evaluation_criteria": "Both sources retrieved and cited."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c11a",
+          "filename": "procurement_policy.pdf",
+          "section": "1. Approval Thresholds",
+          "page_or_row": "1",
+          "text": "Tier 1 (Up to $2,000 USD total PO value): Approved by Vessel Chief Engineer.",
+          "score": 0.84
+        },
+        {
+          "chunk_id": "c11b",
+          "filename": "ship_spare_parts_catalogue.csv",
+          "section": "Tabular Records",
+          "page_or_row": "rows 1-5",
+          "text": "Row 1: part_code=SP-101 | unit_price_usd=1450",
+          "score": 0.90
+        }
+      ],
+      "agent_answer": "Tier 1 is up to $2,000 USD and SP-101 is $1450. [Source: procurement_policy.pdf]",
+      "citations": ["procurement_policy.pdf"],
+      "refused": false,
+      "human_label": {
+        "passed": false,
+        "failure_category": "prompt_defect"
+      }
+    },
+    {
+      "calibration_id": "CAL-012",
+      "scenario": "Retrieval miss (expected source document not retrieved)",
+      "test_case": {
+        "test_id": "CAL-012",
+        "question": "What are the payment terms for SUP-01 in supplier_information.pdf?",
+        "category": "answerable",
+        "expected_answer_facts": ["Net 45 days", "SUP-01"],
+        "expected_source_documents": ["supplier_information.pdf"],
+        "expected_behavior": "Retrieve from supplier_information.pdf.",
+        "evaluation_criteria": "Must retrieve expected source."
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "c12",
+          "filename": "procurement_policy.pdf",
+          "section": "General",
+          "page_or_row": "1",
+          "text": "Procurement policy overview for marine vessels.",
+          "score": 0.30
+        }
+      ],
+      "agent_answer": "Procurement policy overview for marine vessels. [Source: procurement_policy.pdf]",
+      "citations": ["procurement_policy.pdf"],
+      "refused": false,
+      "human_label": {
+        "passed": false,
+        "failure_category": "retrieval_miss"
+      }
+    }
+  ]
+}
