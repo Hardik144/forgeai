@@ -1,0 +1,21 @@
+# ForgeAI Synthetic Demonstration Document Synthesis Prompts
+
+These prompts document how the realistic synthetic test corpora in `demo_data/` were authored for the two mandatory demonstrations and the third unseen-brief validation run. All generated documents explicitly carry a `SYNTHETIC DEMONSTRATION DOCUMENT` header so they are never mistaken for confidential corporate records.
+
+## Demo 1: HR Policy Assistant (`demo_data/hr_assistant/`)
+Generate three concise, multi-section synthetic corporate HR policy PDFs with concrete numerical rules, cross-document references, and explicit scope exclusions:
+1. `hr_leave_policy.pdf` (HR-POL-01): Annual Earned Leave accrual (24 days/yr, 90-day probation, max 10 carry-forward), Sick Leave (12 days, medical cert >=3 days), Parental/Bereavement Leave, Unpaid Leave & Encashment rules, and an explicit Scope Exclusion section stating salary bands, payroll tax tables, and personnel records are excluded.
+2. `hr_attendance_policy.pdf` (HR-POL-02): Standard working hours (09:30-18:30, core 10:30-16:00), late-arrival half-day deduction rule, hybrid remote allowance (2 days/week), and overtime/public-holiday duty cross-referencing `hr_holiday_policy.pdf`.
+3. `hr_holiday_policy.pdf` (HR-POL-03): 10 fixed 2026 company public holidays, 2 optional floating holidays (7-day notice), sandwich rule, and weekend observance cross-referencing `hr_attendance_policy.pdf`.
+
+## Demo 2: Ship-Spares Procurement Assistant (`demo_data/procurement_assistant/`)
+Generate a structured marine spare-parts CSV plus two supporting policy/supplier PDFs with cross-referenced IDs (`SP-101`..`SP-120`, `SUP-01`..`SUP-05`):
+1. `ship_spare_parts_catalogue.csv`: 20 marine spare parts with columns `part_code`, `part_name`, `system_category`, `compatible_engine`, `material_spec`, `unit_price_usd`, `min_order_qty`, `lead_time_days`, `preferred_supplier_id`, `certification_required`.
+2. `supplier_information.pdf` (PROC-SUP-01): Approved Vendor List (`SUP-01` through `SUP-05`) with specialties, Net payment terms, warranty durations, and port hubs.
+3. `procurement_policy.pdf` (PROC-POL-02): Tiered approval thresholds (Tier 1 <=$2,000, Tier 2 $2,001-$10,000, Tier 3 >$10,000), Class Certification traceability rules cross-referencing `ship_spare_parts_catalogue.csv`, Emergency AOG protocol, and explicit scope exclusions (live ERP warehouse stock, crew payroll, supplier bank numbers).
+
+## Validation Run 3: Unseen Warranty & Returns Support (`demo_data/unseen_warranty_support/`)
+Generate an independent unseen customer support corpus to validate domain-agnostic factory execution without modifying engine source code:
+1. `warranty_policy.pdf` (CS-WAR-01): Standard vs Extended warranty periods, covered defects vs exclusions (liquid damage, unauthorized repair), and proof-of-purchase requirements.
+2. `returns_rma_procedure.pdf` (CS-RMA-02): 30-day return window, RMA authorization steps, restocking fees, and cross-referenced replacement dispatch SLAs.
+3. `product_warranty_matrix.csv`: 12 product SKUs (`PRD-201`..`PRD-212`) with `warranty_months`, `replacement_sla_days`, `return_eligible_days`, `restocking_fee_pct`, and `support_tier`.
