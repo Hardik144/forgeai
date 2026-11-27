@@ -1,0 +1,58 @@
+"""FastAPI entrypoint for ForgeAI Platform."""
+
+from __future__ import annotations
+
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from backend.api.platform_routes import platform_router
+from backend.core.logging_config import get_logger
+from backend.db.database import init_db
+
+logger = get_logger("forgeai.api")
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    init_db()
+    logger.info("ForgeAI SQLite database initialized and FastAPI platform ready.")
+    yield
+
+
+def create_app() -> FastAPI:
+    app = FastAPI(
+        title="ForgeAI — The Agent That Builds Agents",
+        description="React + FastAPI AI Agent Engineering Platform with SQLite persistence, groundability checking, automated judging, and bounded optimization.",
+        version="2.0.0",
+        lifespan=lifespan,
+    )
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=[
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            "http://localhost:4173",
+            "http://127.0.0.1:4173",
+        ],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+    app.include_router(platform_router)
+    return app
+
+
+app = create_app()
+
+
+@app.get("/health")
+def root_health() -> dict[str, str]:
+    return {"status": "ok", "service": "ForgeAI"}
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=False)
