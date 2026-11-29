@@ -4,6 +4,14 @@
 
 ---
 
+## 🚀 Quick Links & Live Demos
+
+- **Live Application:** [https://frontend-red-three-31.vercel.app/](https://frontend-red-three-31.vercel.app/)
+- **Walkthrough & Demo Video:** [Watch on Google Drive (3-8 mins)](https://drive.google.com/file/d/1Ydz672hfegKkk0TDYQgGxwIb38KLsLrr/view?usp=sharing)
+- **GitHub Repository:** [https://github.com/Hardik144/forgeai](https://github.com/Hardik144/forgeai)
+
+---
+
 ## Architecture Overview
 
 ```mermaid
