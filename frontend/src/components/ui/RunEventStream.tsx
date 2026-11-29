@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { API_BASE } from '../../api/client';
 import type { RunEventItem } from '../../api/types';
 import { Badge } from './Badge';
 import { StatusDot } from './Primitives';
@@ -35,7 +36,7 @@ export function RunEventStream({
   useEffect(() => {
     if (!active || !runId) return;
 
-    const es = new EventSource(`/api/runs/${encodeURIComponent(runId)}/events?stream=true`);
+    const es = new EventSource(`${API_BASE}/api/runs/${encodeURIComponent(runId)}/events?stream=true`);
     es.addEventListener('run_event', (evt) => {
       try {
         const parsed = JSON.parse((evt as MessageEvent).data) as RunEventItem;

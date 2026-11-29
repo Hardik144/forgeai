@@ -28,8 +28,11 @@ export class ApiError extends Error {
   }
 }
 
+export const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  const resp = await fetch(path, init);
+  const url = path.startsWith('http') ? path : `${API_BASE}${path}`;
+  const resp = await fetch(url, init);
   if (!resp.ok) {
     let msg = `HTTP ${resp.status}`;
     const raw = await resp.text();
@@ -200,12 +203,14 @@ export const api = {
   getReports: (runId: string) =>
     request<ReportsBundle>(`/api/runs/${encodeURIComponent(runId)}/reports`),
   fetchArtifactText: async (runId: string, artifactName: string): Promise<string> => {
-    const resp = await fetch(`/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifactName)}`);
+    const resp = await fetch(
+      `${API_BASE}/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifactName)}`,
+    );
     if (!resp.ok) throw new ApiError(resp.status, `Failed to load ${artifactName}`);
     return resp.text();
   },
   artifactDownloadUrl: (runId: string, artifactName: string) =>
-    `/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifactName)}?download=true`,
+    `${API_BASE}/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifactName)}?download=true`,
 
   // Engineering Audit, Retrieval Debug, Version Diff, Failure Replay, Adversarial & Regression
   getAgentVersions: (runId: string) =>
