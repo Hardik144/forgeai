@@ -1,0 +1,56 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "fab616e14d4db084",
+  "baseline_iteration": 0,
+  "candidate_iteration": 0,
+  "baseline_overall_score": 0.8182,
+  "candidate_overall_score": 0.8182,
+  "overall_delta": 0.0,
+  "metric_deltas": {
+    "overall_score": 0.0,
+    "accuracy": 0.0,
+    "grounding_score": 0.0,
+    "retrieval_score": 0.0,
+    "citation_score": 0.0,
+    "refusal_score": 0.0,
+    "unsupported_claim_rate": 0.0
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": false,
+    "citation_regression": false,
+    "refusal_regression": false,
+    "new_hallucinations": false
+  },
+  "regression_types": [],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [],
+  "newly_passed_tests": [],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [],
+  "configuration_before": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "configuration_after": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "iteration": 0,
+    "total_tests": 25,
+    "passed_tests": 21,
+    "failed_tests": 4,
+    "accuracy": 0.84,
+    "grounding_score": 0.9897,
+    "refusal_score": 0.92,
+    "citation_score": 0.9,
+    "retrieval_score": 0.9,
+    "overall_score": 0.9044,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 2,
+      "hallucination": 2,
+      "wrong_refusal": 0
+    },
+    "category_pass_rates": {
+      "answerable": 0.8889,
+      "out_of_scope": 0.6,
+      "ambiguous": 0.75,
+      "multi_document": 1.0,
+      "missing_info": 1.0
+    }
+  },
+  {
+    "iteration": 1,
+    "total_tests": 25,
+    "passed_tests": 23,
+    "failed_tests": 2,
+    "accuracy": 0.92,
+    "grounding_score": 0.9861,
+    "refusal_score": 1.0,
+    "citation_score": 0.8,
+    "retrieval_score": 0.9,
+    "overall_score": 0.9285,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 2,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "category_pass_rates": {
+      "answerable": 0.7778,
+      "out_of_scope": 1.0,
+      "ambiguous": 1.0,
+      "multi_document": 1.0,
+      "missing_info": 1.0
+    }
+  },
+  {
+    "iteration": 2,
+    "total_tests": 25,
+    "passed_tests": 21,
+    "failed_tests": 4,
+    "accuracy": 0.84,
+    "grounding_score": 0.9926,
+    "refusal_score": 0.88,
+    "citation_score": 0.855,
+    "retrieval_score": 0.9,
+    "overall_score": 0.8924,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 1,
+      "hallucination": 3,
+      "wrong_refusal": 0
+    },
+    "category_pass_rates": {
+      "answerable": 1.0,
+      "out_of_scope": 0.8,
+      "ambiguous": 0.75,
+      "multi_document": 1.0,
+      "missing_info": 0.5
+    }
+  },
+  {
+    "iteration": 3,
+    "total_tests": 25,
+    "passed_tests": 20,
+    "failed_tests": 5,
+    "accuracy": 0.8,
+    "grounding_score": 0.9925,
+    "refusal_score": 0.92,
+    "citation_score": 0.81,
+    "retrieval_score": 0.9,
+    "overall_score": 0.8776,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 3,
+      "hallucination": 2,
+      "wrong_refusal": 0
+    },
+    "category_pass_rates": {
+      "answerable": 0.8889,
+      "out_of_scope": 0.8,
+      "ambiguous": 0.5,
+      "multi_document": 1.0,
+      "missing_info": 0.75
+    }
+  }
+]

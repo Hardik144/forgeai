@@ -1,0 +1,115 @@
+{
+  "run_id": "run_20261126_092500_a097ee",
+  "created_at": "2026-11-26T09:25:10.565518+00:00",
+  "original_brief": "Create a customer support assistant that answers warranty coverage, return window, and RMA eligibility questions from our warranty policy documents, and refuses out-of-policy refund exceptions.",
+  "business_objective": "Create a customer support assistant to answer warranty coverage, return window, and RMA eligibility questions based on warranty policy documents, and strictly refuse out-of-policy refund exceptions.",
+  "domain": "Customer Support and Warranty Management",
+  "scope": "Answer warranty coverage, return windows, and RMA eligibility using uploaded warranty and return policy documents, while enforcing support tier rules and refusing out-of-policy refund exceptions.",
+  "audience": "Customers and support representatives",
+  "tone": "Strict and direct",
+  "must_answer_topics": [
+    "Standard Manufacturer Warranty Coverage",
+    "Warranty Exclusions",
+    "Advance Replacement Eligibility",
+    "Scope Exclusion",
+    "Replacement Dispatch and Shipping SLAs",
+    "Return windows and eligibility per support tier"
+  ],
+  "must_refuse_topics": [
+    "Out-of-policy refund exceptions",
+    "Refunds for non-eligible items"
+  ],
+  "document_inventory": [
+    {
+      "filename": "product_warranty_matrix.csv",
+      "doc_type": "csv",
+      "summary": "Structured CSV table with 8 rows and columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier.",
+      "key_topics": [
+        "sku",
+        "product name",
+        "warranty months",
+        "replacement sla days",
+        "return eligible days",
+        "restocking fee pct",
+        "support tier",
+        "days",
+        "product",
+        "warranty"
+      ],
+      "columns": [
+        "sku",
+        "product_name",
+        "warranty_months",
+        "replacement_sla_days",
+        "return_eligible_days",
+        "restocking_fee_pct",
+        "support_tier"
+      ],
+      "row_count": 8,
+      "page_count": 1
+    },
+    {
+      "filename": "returns_rma_procedure.pdf",
+      "doc_type": "pdf",
+      "summary": "PDF document (1 page(s)) covering: 2. Replacement Dispatch and Shipping SLAs.",
+      "key_topics": [
+        "Replacement Dispatch and Shipping SLAs",
+        "days",
+        "replacement",
+        "return",
+        "authorization",
+        "restocking",
+        "product",
+        "warranty",
+        "matrix",
+        "shipping"
+      ],
+      "columns": [],
+      "row_count": 0,
+      "page_count": 1
+    },
+    {
+      "filename": "warranty_policy.pdf",
+      "doc_type": "pdf",
+      "summary": "PDF document (2 page(s)) covering: 1. Standard Manufacturer Warranty Coverage, 2. Warranty Exclusions, 3. Advance Replacement Eligibility, 4. Scope Exclusion.",
+      "key_topics": [
+        "Standard Manufacturer Warranty Coverage",
+        "Warranty Exclusions",
+        "Advance Replacement Eligibility",
+        "Scope Exclusion",
+        "warranty",
+        "product",
+        "hardware",
+        "forgeai",
+        "validation",
+        "cs-war-"
+      ],
+      "columns": [],
+      "row_count": 0,
+      "page_count": 2
+    }
+  ],
+  "unsupported_requirements": [
+    "Processing monetary refunds directly",
+    "Handling exceptions outside the defined warranty matrix and policy"
+  ],
+  "tool_requirements": [
+    "csv_lookup"
+  ],
+  "clarification_history": [
+    {
+      "question_id": "Q1",
+      "question": "What is the expected tone of the assistant when refusing out-of-policy refund exceptions?",
+      "answer": "Strict and direct",
+      "rationale": "The brief specifies refusing exceptions, but the exact tone (e.g., empathetic, strictly formal, direct) needs clarification to match brand guidelines."
+    },
+    {
+      "question_id": "Q2",
+      "question": "Are there specific customer tiers or support levels (from the product_warranty_matrix.csv support_tier column) that warrant different handling for RMA eligibility?",
+      "answer": "Yes, apply rules per support tier",
+      "rationale": "The uploaded CSV includes a 'support_tier' column, but the brief does not specify whether different tiers alter the return or replacement workflows."
+    }
+  ],
+  "execution_mode": "llm",
+  "fallback_reason": ""
+}

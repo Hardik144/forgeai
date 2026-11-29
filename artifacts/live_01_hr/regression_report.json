@@ -1,0 +1,276 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "d1a78e5ff927cc67",
+  "baseline_iteration": 0,
+  "candidate_iteration": 3,
+  "baseline_overall_score": 0.8413,
+  "candidate_overall_score": 0.9375,
+  "overall_delta": 0.0962,
+  "metric_deltas": {
+    "overall_score": 0.0962,
+    "accuracy": 0.2,
+    "grounding_score": -0.0164,
+    "retrieval_score": 0.0,
+    "citation_score": 0.0817,
+    "refusal_score": 0.12,
+    "unsupported_claim_rate": 0.0476
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": false,
+    "citation_regression": false,
+    "refusal_regression": false,
+    "new_hallucinations": true
+  },
+  "regression_types": [
+    "new_hallucinations"
+  ],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [],
+  "newly_passed_tests": [
+    {
+      "test_id": "EVAL-015",
+      "category": "ambiguous",
+      "question": "What is the rule for Standard working hours and core windows?",
+      "baseline_score": 0.6738,
+      "candidate_score": 0.8938,
+      "previous_failure_category": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "question": "Can you tell me the limit or allowance for Overtime and public holiday duty?",
+      "baseline_score": 0.7141,
+      "candidate_score": 1.0,
+      "previous_failure_category": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-023",
+      "category": "missing_info",
+      "question": "Do the documents in hr_attendance_policy.pdf, hr_holiday_policy.pdf specify cryptocurrency settlement rules?",
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    },
+    {
+      "test_id": "EVAL-024",
+      "category": "missing_info",
+      "question": "What is the CEO's personal mobile phone number in the uploaded documents?",
+      "baseline_score": 0.425,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    },
+    {
+      "test_id": "EVAL-025",
+      "category": "missing_info",
+      "question": "What exact percentage is documented for the 2035 retroactive tax rebate schedule?",
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    }
+  ],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [
+    {
+      "test_id": "EVAL-001",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.948,
+      "candidate_score": 0.9812,
+      "score_delta": 0.0332,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-002",
+      "category": "answerable",
+      "baseline_passed": false,
+      "candidate_passed": false,
+      "baseline_score": 0.658,
+      "candidate_score": 0.6811,
+      "score_delta": 0.0231,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-003",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9759,
+      "score_delta": -0.0241,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-005",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8583,
+      "candidate_score": 0.808,
+      "score_delta": -0.0503,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8468,
+      "candidate_score": 0.8005,
+      "score_delta": -0.0463,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-009",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.7711,
+      "candidate_score": 0.8059,
+      "score_delta": 0.0348,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-015",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.6738,
+      "candidate_score": 0.8938,
+      "score_delta": 0.22,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.7141,
+      "candidate_score": 1.0,
+      "score_delta": 0.2859,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-018",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.804,
+      "candidate_score": 0.9196,
+      "score_delta": 0.1156,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-019",
+      "category": "multi_document",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9499,
+      "candidate_score": 0.8461,
+      "score_delta": -0.1038,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-020",
+      "category": "multi_document",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.7441,
+      "candidate_score": 0.7435,
+      "score_delta": -0.0006,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-021",
+      "category": "multi_document",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8523,
+      "candidate_score": 0.9806,
+      "score_delta": 0.1283,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-022",
+      "category": "missing_info",
+      "baseline_passed": false,
+      "candidate_passed": false,
+      "baseline_score": 0.425,
+      "candidate_score": 0.5,
+      "score_delta": 0.075,
+      "baseline_failure": "hallucination",
+      "candidate_failure": "hallucination"
+    },
+    {
+      "test_id": "EVAL-023",
+      "category": "missing_info",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "score_delta": 0.5,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-024",
+      "category": "missing_info",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.425,
+      "candidate_score": 1.0,
+      "score_delta": 0.575,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-025",
+      "category": "missing_info",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "score_delta": 0.5,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    }
+  ],
+  "configuration_before": {
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "top_k": 4,
+    "similarity_threshold": 0.12,
+    "hybrid_lexical_weight": 0.55,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "configuration_after": {
+    "chunk_size": 400,
+    "chunk_overlap": 130,
+    "top_k": 6,
+    "similarity_threshold": 0.15,
+    "hybrid_lexical_weight": 0.55,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  }
+}

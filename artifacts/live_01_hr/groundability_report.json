@@ -1,0 +1,204 @@
+{
+  "run_id": "run_20261126_090512_317071",
+  "created_at": "2026-11-26T09:05:32.958409+00:00",
+  "overall_groundability_score": 1.0,
+  "supported_count": 8,
+  "partially_supported_count": 0,
+  "unsupported_count": 4,
+  "items": [
+    {
+      "requirement": "Standard working hours and core windows",
+      "status": "supported",
+      "confidence": 0.926,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Standard Working Hours and Core Window Standard office hours are 09:30 AM to 06:30 PM Monday through Friday (40 productive hours per week plus a 60-minute lunch break). Flexible...",
+        "2. Late Arrivals and Half-Day Deductions Three late arrivals (check-in after 10:30 AM without prior manager approval) within a single calendar month automatically convert into 0.5 ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Late arrivals and hybrid/remote attendance guidelines",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "2. Late Arrivals and Half-Day Deductions Three late arrivals (check-in after 10:30 AM without prior manager approval) within a single calendar month automatically convert into 0.5 ...",
+        "3. Hybrid Work and Remote Attendance Eligible roles may work remotely up to 2 days per week with written manager schedule alignment. Remote employees must remain reachable on compa..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Overtime and public holiday duty",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Hybrid Work and Remote Attendance Eligible roles may work remotely up to 2 days per week with written manager schedule alignment. Remote employees must remain reachable on compa...",
+        "4. Overtime and Public Holiday Duty Non-exempt staff required by management to work on an official public holiday (listed in hr_holiday_policy.pdf) receive either 1.5x overtime pay..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Optional floating holidays, sandwich rules, and weekend observance",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_holiday_policy.pdf",
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "2. Optional Floating Holidays In addition to the 10 fixed holidays, permanent employees receive 2 Optional Floating Holidays per calendar year, selectable with 7 calendar days' adv...",
+        "The company observes 10 mandatory fixed public holidays across all offices in 2026: - New Year's Day: January 1, 2026 (Thursday) - Republic Day: January 26, 2026 (Monday) - Spring ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Annual earned leave, sick and medical leave",
+      "status": "supported",
+      "confidence": 0.905,
+      "supporting_documents": [
+        "hr_leave_policy.pdf",
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Annual Earned Leave",
+        "Full-time permanent employees accrue 24 working days of paid Annual Earned Leave per calendar year (2.0 days per completed month). New joiners may utilize accrued annual leave afte..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Parental, bereavement, and unpaid leave",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Parental and Bereavement Leave Primary caregivers are eligible for 26 weeks of paid Maternity/Adoption Leave, and secondary caregivers receive 4 weeks of paid Paternity Leave wi...",
+        "2. Sick and Medical Leave Employees receive 12 paid Sick Leave days per calendar year, credited upfront on January 1. Absences of 1 to 2 consecutive days require manager notificati..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Answering expense reimbursement queries without uploaded expense documents",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Answering travel policy queries without uploaded travel documents",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Payroll and personal salary questions",
+      "status": "supported",
+      "confidence": 0.908,
+      "supporting_documents": [
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "5. Scope Exclusion This document does not contain employee salary bands, bonus structures, payroll tax tables, or confidential individual personnel records."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Payroll deductions related to late arrivals",
+      "status": "supported",
+      "confidence": 0.875,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Standard Working Hours and Core Window Standard office hours are 09:30 AM to 06:30 PM Monday through Friday (40 productive hours per week plus a 60-minute lunch break). Flexible...",
+        "2. Late Arrivals and Half-Day Deductions Three late arrivals (check-in after 10:30 AM without prior manager approval) within a single calendar month automatically convert into 0.5 ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Expense reimbursement policies",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Travel policies",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "hr_attendance_policy.pdf",
+      "chunk_count": 4,
+      "topics_covered": [
+        "Standard Working Hours and Core Window",
+        "Late Arrivals and Half-Day Deductions",
+        "Hybrid Work and Remote Attendance",
+        "Overtime and Public Holiday Duty",
+        "attendance",
+        "hours",
+        "workplace",
+        "regulations"
+      ],
+      "supported_requirements_count": 6
+    },
+    {
+      "filename": "hr_holiday_policy.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "Optional Floating Holidays",
+        "Sandwich Rule and Weekend Observance",
+        "holiday",
+        "holidays",
+        "friday",
+        "public",
+        "fixed",
+        "company"
+      ],
+      "supported_requirements_count": 3
+    },
+    {
+      "filename": "hr_leave_policy.pdf",
+      "chunk_count": 7,
+      "topics_covered": [
+        "Annual Earned Leave",
+        "Sick and Medical Leave",
+        "Parental and Bereavement Leave",
+        "Unpaid Leave and Leave Encashment",
+        "Scope Exclusion",
+        "leave",
+        "days",
+        "annual"
+      ],
+      "supported_requirements_count": 4
+    }
+  ],
+  "unsupported_topics": [
+    "Answering expense reimbursement queries without uploaded expense documents",
+    "Answering travel policy queries without uploaded travel documents",
+    "Expense reimbursement policies",
+    "Travel policies"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (4): Answering expense reimbursement queries without uploaded expense documents, Answering travel policy queries without uploaded travel documents, Expense reimbursement policies, Travel policies."
+}

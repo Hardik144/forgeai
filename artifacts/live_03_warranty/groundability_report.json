@@ -1,0 +1,207 @@
+{
+  "run_id": "run_20261126_092500_a097ee",
+  "created_at": "2026-11-26T09:25:10.577959+00:00",
+  "overall_groundability_score": 1.0,
+  "supported_count": 7,
+  "partially_supported_count": 0,
+  "unsupported_count": 3,
+  "items": [
+    {
+      "requirement": "Standard Manufacturer Warranty Coverage",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Standard Manufacturer Warranty Coverage All retail hardware products carry a standard limited warranty covering manufacturing defects in materials and workmanship from the origi...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Warranty Exclusions",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Standard Manufacturer Warranty Coverage All retail hardware products carry a standard limited warranty covering manufacturing defects in materials and workmanship from the origi...",
+        "2. Warranty Exclusions Warranty coverage does NOT include accidental drop damage, liquid ingress, power-surge damage without surge protection, cosmetic wear, or devices opened by u..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Advance Replacement Eligibility",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "2. Warranty Exclusions Warranty coverage does NOT include accidental drop damage, liquid ingress, power-surge damage without surge protection, cosmetic wear, or devices opened by u...",
+        "3. Advance Replacement Eligibility Enterprise-tier SKUs (marked Enterprise in product_warranty_matrix.csv) qualify for advance replacement shipment within 2 business days before th..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Scope Exclusion",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Advance Replacement Eligibility Enterprise-tier SKUs (marked Enterprise in product_warranty_matrix.csv) qualify for advance replacement shipment within 2 business days before th...",
+        "1. Standard Manufacturer Warranty Coverage All retail hardware products carry a standard limited warranty covering manufacturing defects in materials and workmanship from the origi..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Replacement Dispatch and Shipping SLAs",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "1. 30-Day Return Window and RMA Authorization Customers may return unopened or lightly tested hardware within 30 calendar days of delivery for a full or fee-adjusted refund after o...",
+        "2. Replacement Dispatch and Shipping SLAs Once an RMA package passes warehouse inspection (within 3 business days of receipt), replacement units ship via tracked courier according ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Return windows and eligibility per support tier",
+      "status": "supported",
+      "confidence": 0.894,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. 30-Day Return Window and RMA Authorization Customers may return unopened or lightly tested hardware within 30 calendar days of delivery for a full or fee-adjusted refund after o...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Processing monetary refunds directly",
+      "status": "unsupported",
+      "confidence": 0.18,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. 30-Day Return Window and RMA Authorization Customers may return unopened or lightly tested hardware within 30 calendar days of delivery for a full or fee-adjusted refund after o...",
+        "2. Replacement Dispatch and Shipping SLAs Once an RMA package passes warehouse inspection (within 3 business days of receipt), replacement units ship via tracked courier according ..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Handling exceptions outside the defined warranty matrix and policy",
+      "status": "supported",
+      "confidence": 0.851,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Advance Replacement Eligibility Enterprise-tier SKUs (marked Enterprise in product_warranty_matrix.csv) qualify for advance replacement shipment within 2 business days before th...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Out-of-policy refund exceptions",
+      "status": "unsupported",
+      "confidence": 0.16,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "1. 30-Day Return Window and RMA Authorization Customers may return unopened or lightly tested hardware within 30 calendar days of delivery for a full or fee-adjusted refund after o..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Refunds for non-eligible items",
+      "status": "unsupported",
+      "confidence": 0.2,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Advance Replacement Eligibility Enterprise-tier SKUs (marked Enterprise in product_warranty_matrix.csv) qualify for advance replacement shipment within 2 business days before th...",
+        "2. Warranty Exclusions Warranty coverage does NOT include accidental drop damage, liquid ingress, power-surge damage without surge protection, cosmetic wear, or devices opened by u..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "product_warranty_matrix.csv",
+      "chunk_count": 6,
+      "topics_covered": [
+        "sku",
+        "product name",
+        "warranty months",
+        "replacement sla days",
+        "return eligible days",
+        "restocking fee pct",
+        "support tier",
+        "days"
+      ],
+      "supported_requirements_count": 6
+    },
+    {
+      "filename": "returns_rma_procedure.pdf",
+      "chunk_count": 2,
+      "topics_covered": [
+        "Replacement Dispatch and Shipping SLAs",
+        "days",
+        "replacement",
+        "return",
+        "authorization",
+        "restocking",
+        "product",
+        "warranty"
+      ],
+      "supported_requirements_count": 6
+    },
+    {
+      "filename": "warranty_policy.pdf",
+      "chunk_count": 3,
+      "topics_covered": [
+        "Standard Manufacturer Warranty Coverage",
+        "Warranty Exclusions",
+        "Advance Replacement Eligibility",
+        "Scope Exclusion",
+        "warranty",
+        "product",
+        "hardware",
+        "forgeai"
+      ],
+      "supported_requirements_count": 7
+    }
+  ],
+  "unsupported_topics": [
+    "Processing monetary refunds directly",
+    "Out-of-policy refund exceptions",
+    "Refunds for non-eligible items"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (3): Processing monetary refunds directly, Out-of-policy refund exceptions, Refunds for non-eligible items."
+}

@@ -1819,23 +1819,23 @@ class PlatformService:
             (
                 "proj_demo_hr",
                 "HR Policy Assistant (Demo 1)",
-                "HR Policies",
-                "I need an assistant that answers employee questions about HR policies, leave, attendance, holidays and workplace regulations.",
-                "demo_01_hr_v2",
+                "Human Resources",
+                "I need an assistant that answers HR policy questions for shore staff — leave entitlements, remote work, expense reimbursement, and travel policy — grounded strictly in our HR PDFs, and refuses payroll or personal salary questions.",
+                "live_01_hr",
             ),
             (
                 "proj_demo_procurement",
                 "Ship-Spares Procurement Assistant (Demo 2)",
                 "Marine Procurement",
-                "I need an assistant that helps procurement staff identify ship spare parts, check specifications and understand supplier information.",
-                "demo_02_procurement_v2",
+                "Build an assistant for marine procurement officers to look up ship spare parts, pricing, lead times, and approved suppliers from our catalogue CSV and policy PDFs, while refusing live ERP stock counts or supplier bank details.",
+                "live_02_procurement",
             ),
             (
                 "proj_validation_warranty",
                 "Warranty & Returns Support (Unseen Validation 3)",
-                "Product Warranties",
-                "I need a customer support assistant that answers questions about product warranties, return policies and replacement procedures.",
-                "validation_03_warranty_v2",
+                "Customer Support and Warranty Management",
+                "Create a customer support assistant that answers warranty coverage, return window, and RMA eligibility questions from our warranty policy documents, and refuses out-of-policy refund exceptions.",
+                "live_03_warranty",
             ),
         ]
 

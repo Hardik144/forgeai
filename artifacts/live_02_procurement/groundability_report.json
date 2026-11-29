@@ -1,0 +1,184 @@
+{
+  "run_id": "run_20261126_090800_7d40f6",
+  "created_at": "2026-11-26T09:08:05.481391+00:00",
+  "overall_groundability_score": 1.0,
+  "supported_count": 5,
+  "partially_supported_count": 0,
+  "unsupported_count": 4,
+  "items": [
+    {
+      "requirement": "Approval Thresholds and Competitive Bidding",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "1. Approval Thresholds and Competitive Bidding",
+        "- Tier 1 (Up to $2,000 USD total PO value): Approved by Vessel Chief Engineer or Shore Procurement Officer; single AVL quote permitted using ship_spare_parts_catalogue.csv referenc..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Class Certification and Traceability",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "- Tier 1 (Up to $2,000 USD total PO value): Approved by Vessel Chief Engineer or Shore Procurement Officer; single AVL quote permitted using ship_spare_parts_catalogue.csv referenc...",
+        "2. Class Certification and Traceability Critical machinery parts (Fuel Injection, Turbochargers, Safety Valves, Propulsion, Fire & Safety) MUST ship with original Class Certificate..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Emergency Requisition Protocol",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Emergency Vessel-Off-Hire (AOG / Critical Breakdown) Procedure When a vessel faces imminent off-hire or Port State Control detention, procurement staff may invoke the Emergency ...",
+        "2. Class Certification and Traceability Critical machinery parts (Fuel Injection, Turbochargers, Safety Valves, Propulsion, Fire & Safety) MUST ship with original Class Certificate..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Spare parts pricing, lead times, and minimum order quantities",
+      "status": "supported",
+      "confidence": 0.792,
+      "supporting_documents": [
+        "ship_spare_parts_catalogue.csv",
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Approved supplier information and warranty terms",
+      "status": "supported",
+      "confidence": 0.943,
+      "supporting_documents": [
+        "supplier_information.pdf",
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "- Payment Terms: Net 45 days; 2% early payment discount if settled within 10 days. - Warranty: 18 months from installation or 24 months from delivery, whichever comes first. - Port...",
+        "SUP-03: Straits Thermal & Separation Pte Ltd (Singapore) - Specialties: Purifier Bowl Assemblies, Titanium Heat Exchanger Plates, Boiler Safety Valves, IGS Demisters. - Payment Ter..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Real-time inventory checking via live ERP connection",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Live ERP stock counts",
+      "status": "unsupported",
+      "confidence": 0.24,
+      "supporting_documents": [
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "4. Excluded Information This policy does not authorize sharing live vessel ERP warehouse stock quantities, crew payroll data, or confidential supplier bank account numbers."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Supplier bank details",
+      "status": "unsupported",
+      "confidence": 0.24,
+      "supporting_documents": [
+        "supplier_information.pdf",
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "1. Approved Vendor List (AVL) Overview",
+        "All ship spare parts purchases must be routed through verified suppliers listed below. Emergency spot-buys from unlisted vendors require Technical Superintendent and Fleet Procurem..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Supplier contact details or port hubs not explicitly listed in supplier_information.pdf",
+      "status": "unsupported",
+      "confidence": 0.251,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "3. Emergency Vessel-Off-Hire (AOG / Critical Breakdown) Procedure When a vessel faces imminent off-hire or Port State Control detention, procurement staff may invoke the Emergency ...",
+        "All ship spare parts purchases must be routed through verified suppliers listed below. Emergency spot-buys from unlisted vendors require Technical Superintendent and Fleet Procurem..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "procurement_policy.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "Approval Thresholds and Competitive Bidding",
+        "Class Certification and Traceability",
+        "Emergency Requisition Protocol",
+        "Excluded Information",
+        "fleet",
+        "procurement",
+        "competitive",
+        "tier"
+      ],
+      "supported_requirements_count": 5
+    },
+    {
+      "filename": "ship_spare_parts_catalogue.csv",
+      "chunk_count": 20,
+      "topics_covered": [
+        "part code",
+        "part name",
+        "system category",
+        "compatible engine",
+        "material spec",
+        "unit price usd",
+        "min order qty",
+        "lead time days"
+      ],
+      "supported_requirements_count": 4
+    },
+    {
+      "filename": "supplier_information.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "warranty",
+        "payment",
+        "days",
+        "months",
+        "sup-",
+        "specialties",
+        "terms",
+        "port"
+      ],
+      "supported_requirements_count": 2
+    }
+  ],
+  "unsupported_topics": [
+    "Real-time inventory checking via live ERP connection",
+    "Live ERP stock counts",
+    "Supplier bank details",
+    "Supplier contact details or port hubs not explicitly listed in supplier_information.pdf"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (4): Real-time inventory checking via live ERP connection, Live ERP stock counts, Supplier bank details, Supplier contact details or port hubs not explicitly listed in supplier_information.pdf."
+}

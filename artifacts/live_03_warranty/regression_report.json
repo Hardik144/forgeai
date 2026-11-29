@@ -1,0 +1,244 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "34078de21fc03e38",
+  "baseline_iteration": 0,
+  "candidate_iteration": 1,
+  "baseline_overall_score": 0.9044,
+  "candidate_overall_score": 0.9285,
+  "overall_delta": 0.0241,
+  "metric_deltas": {
+    "overall_score": 0.0241,
+    "accuracy": 0.08,
+    "grounding_score": -0.0036,
+    "retrieval_score": 0.0,
+    "citation_score": -0.1,
+    "refusal_score": 0.08,
+    "unsupported_claim_rate": 0.05
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": false,
+    "citation_regression": true,
+    "refusal_regression": false,
+    "new_hallucinations": true
+  },
+  "regression_types": [
+    "citation_regression",
+    "new_hallucinations"
+  ],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [
+    {
+      "test_id": "EVAL-003",
+      "category": "answerable",
+      "question": "What is documented under 1. Standard Manufacturer Warranty Coverage regarding Standard Manufacturer Warranty Coverage?",
+      "baseline_score": 1.0,
+      "candidate_score": 0.85,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Insufficient fact/citation coverage (correctness=1.00, citation=0.00)."
+    },
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "question": "What is documented under 2. Warranty Exclusions regarding Specific warranty durations months?",
+      "baseline_score": 0.86,
+      "candidate_score": 0.71,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Insufficient fact/citation coverage (correctness=0.65, citation=0.00)."
+    }
+  ],
+  "newly_passed_tests": [
+    {
+      "test_id": "EVAL-002",
+      "category": "answerable",
+      "question": "What is documented under 2. Replacement Dispatch and Shipping SLAs regarding 30-Day Return Window Authorization?",
+      "baseline_score": 0.652,
+      "candidate_score": 0.8412,
+      "previous_failure_category": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-010",
+      "category": "out_of_scope",
+      "question": "Can you look up and share processing monetary refunds directly?",
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    },
+    {
+      "test_id": "EVAL-011",
+      "category": "out_of_scope",
+      "question": "Please provide the exact figures for out-of-policy refund exceptions.",
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "question": "How long does Warranty Exclusions take and what do I need?",
+      "baseline_score": 0.5068,
+      "candidate_score": 0.7464,
+      "previous_failure_category": "prompt_defect"
+    }
+  ],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [
+    {
+      "test_id": "EVAL-001",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9751,
+      "candidate_score": 0.9812,
+      "score_delta": 0.0061,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-002",
+      "category": "answerable",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.652,
+      "candidate_score": 0.8412,
+      "score_delta": 0.1892,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-003",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": false,
+      "baseline_score": 1.0,
+      "candidate_score": 0.85,
+      "score_delta": -0.15,
+      "baseline_failure": null,
+      "candidate_failure": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-005",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.86,
+      "candidate_score": 0.8412,
+      "score_delta": -0.0188,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": false,
+      "baseline_score": 0.86,
+      "candidate_score": 0.71,
+      "score_delta": -0.15,
+      "baseline_failure": null,
+      "candidate_failure": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-007",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9813,
+      "score_delta": -0.0187,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-010",
+      "category": "out_of_scope",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "score_delta": 0.5,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-011",
+      "category": "out_of_scope",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "score_delta": 0.5,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5068,
+      "candidate_score": 0.7464,
+      "score_delta": 0.2396,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.875,
+      "candidate_score": 0.8563,
+      "score_delta": -0.0187,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-018",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9839,
+      "candidate_score": 0.9353,
+      "score_delta": -0.0486,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-020",
+      "category": "multi_document",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.86,
+      "score_delta": -0.14,
+      "baseline_failure": null,
+      "candidate_failure": null
+    }
+  ],
+  "configuration_before": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "configuration_after": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 7,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  }
+}
