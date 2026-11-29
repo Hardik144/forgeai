@@ -1,0 +1,21 @@
+part_code,part_name,system_category,compatible_engine,material_spec,unit_price_usd,min_order_qty,lead_time_days,preferred_supplier_id,certification_required
+SP-101,Main Engine Fuel Injector Valve,Fuel Injection,MAN B&W 6S50MC,Hardened Alloy Steel,1450,2,14,SUP-01,Lloyd's Register Type Approved
+SP-102,Cylinder Liner Cooling O-Ring Kit,Cooling System,MAN B&W 6S50MC,Viton Fluoroelastomer,185,5,7,SUP-02,ISO 9001 Material Cert
+SP-103,Turbocharger Cartridge Assembly,Air & Exhaust,ABB TPL77-B,Inconel 718 / Forged Steel,8900,1,28,SUP-01,DNV Class Certificate
+SP-104,Lube Oil Purifier Bowl Disc Stack,Lubrication,Alfa Laval S830,316L Stainless Steel,2350,1,18,SUP-03,ABS Marine Class Cert
+SP-105,Auxiliary Generator Piston Ring Set,Auxiliary Engine,Wartsila 6L20,Cast Iron Chrome Plated,420,4,10,SUP-02,DNV Class Certificate
+SP-106,Sea Water Ballast Pump Mechanical Seal,Ballast & Bilge,Shinko KV-250,Silicon Carbide / EPDM,610,2,9,SUP-04,ISO 9001 Material Cert
+SP-107,Exhaust Gas Boiler Safety Relief Valve,Boiler & Steam,Aalborg OS-TCi,Bronze / Stainless Trim,1780,1,21,SUP-03,Lloyd's Register Type Approved
+SP-108,Steering Gear Hydraulic Solenoid Valve,Deck & Steering,Rolls-Royce SR642,Forged Carbon Steel,940,2,12,SUP-04,ABS Marine Class Cert
+SP-109,Fresh Water Generator Titanium Plate Pack,Fresh Water,Alfa Laval JWP-26,Grade 1 Titanium,3100,1,16,SUP-03,DNV Class Certificate
+SP-110,Air Compressor High Pressure Valve Plate,Compressed Air,Sperre HL2-105,Tempered Spring Steel,295,4,7,SUP-02,ISO 9001 Material Cert
+SP-111,Crankcase Oil Mist Detector Sensor,Safety & Monitoring,Schaller Visatron VN215,Anodized Aluminum,1620,1,15,SUP-05,MED Wheelmark + DNV
+SP-112,Fuel Oil Transfer Gear Pump Rotor,Fuel Transfer,IMO ACF 052,Nitrided Tool Steel,780,2,11,SUP-01,ISO 9001 Material Cert
+SP-113,Bow Thruster Shaft Lip Seal Ring,Propulsion,Kamewa TT2000,HNBR Marine Elastomer,1190,2,20,SUP-04,Lloyd's Register Type Approved
+SP-114,Bilge Oily Water Separator Coalescer Filter,Environmental,RWO SKIT/S-DEB 2.5,Borosilicate Microfiber,340,6,6,SUP-05,IMO MEPC.107(49) Cert
+SP-115,Main Switchboard UVR Trip Coil 230V,Electrical,Schneider Masterpact NW,Copper / Epoxy Encapsulated,260,3,8,SUP-05,IEC 60947 Marine Cert
+SP-116,Jacket Cooling Thermostatic Mixing Valve,Cooling System,AMOT 3BOJC,Cast Bronze,1290,1,14,SUP-02,ABS Marine Class Cert
+SP-117,Cargo Hold Hatch Cover Hydraulic Cylinder,Cargo Handling,MacGregor HC-400,Chrome-Plated 42CrMo4,4650,1,30,SUP-04,DNV Class Certificate
+SP-118,Inert Gas Deck Water Seal Demister Pad,Tanker Safety,Wartsila Moss IGS,904L Stainless Mesh,1540,2,19,SUP-03,MED Wheelmark + DNV
+SP-119,Auxiliary Boiler Flame Scanner Photocell,Boiler & Steam,Honeywell C7027A,Quartz / Brass Housing,310,3,7,SUP-05,ISO 9001 Material Cert
+SP-120,Emergency Fire Pump Impeller Bronze,Fire & Safety,Desmi NSL125,Nickel-Aluminum Bronze,1875,1,17,SUP-01,MED Wheelmark + Lloyd's

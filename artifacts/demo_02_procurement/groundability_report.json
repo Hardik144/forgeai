@@ -1,0 +1,244 @@
+{
+  "run_id": "demo_02_procurement",
+  "created_at": "2026-11-25T16:31:58.702598+00:00",
+  "overall_groundability_score": 0.9591,
+  "supported_count": 11,
+  "partially_supported_count": 1,
+  "unsupported_count": 2,
+  "items": [
+    {
+      "requirement": "procurement staff identify ship spare parts",
+      "status": "supported",
+      "confidence": 0.905,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf",
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Fleet Marine Procurement Policy (Document ID: PROC-POL-02) (Page 1) ============================================================== 1...",
+        "riginal Class Certificates (DNV, Lloyd's Register, ABS, or MED Wheelmark) matching the certificate requirement in ship_spare_parts_catalogue.csv. Non-certified counterfeit or grey-..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "specifications",
+      "status": "partially_supported",
+      "confidence": 0.525,
+      "supporting_documents": [
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Approved Maritime Spare Parts Supplier Directory (Document ID: PROC-SUP-01) (Page 1) ===============================================...",
+        "l sign-off. SUP-01: Nordic Marine Propulsion GmbH (Hamburg, Germany) - Specialties: Main Engine Fuel Injection, Turbochargers, Fuel Transfer, Fire Pumps. - Payment Terms: Net 45 da..."
+      ],
+      "gaps": "Partial keyword/topic evidence exists, but specific rules or edge cases may be incomplete."
+    },
+    {
+      "requirement": "supplier information",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Fleet Marine Procurement Policy (Document ID: PROC-POL-02) (Page 1) ============================================================== 1...",
+        "001 to $10,000 USD total PO value): Requires minimum 2 written supplier quotes and approval by the Fleet Technical Superintendent. - Tier 3 (Above $10,000 USD total PO value): Requ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "1. Approval Thresholds and Competitive Bidding",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Fleet Marine Procurement Policy (Document ID: PROC-POL-02) (Page 1) ============================================================== 1...",
+        "001 to $10,000 USD total PO value): Requires minimum 2 written supplier quotes and approval by the Fleet Technical Superintendent. - Tier 3 (Above $10,000 USD total PO value): Requ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Class Certification and Traceability",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "001 to $10,000 USD total PO value): Requires minimum 2 written supplier quotes and approval by the Fleet Technical Superintendent. - Tier 3 (Above $10,000 USD total PO value): Requ...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Emergency Requisition Protocol",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "ship_spare_parts_catalogue.csv",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Fleet Marine Procurement Policy (Document ID: PROC-POL-02) (Page 2) ============================================================== 3...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "4. Excluded Information",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "with verbal + email confirmation from the Fleet Director. - Air-freight dispatch must be booked within 12 hours using the nearest port hub listed in supplier_information.pdf. 4. Ex..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "part code",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "part name",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "ship_spare_parts_catalogue.csv"
+      ],
+      "evidence_snippets": [
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "system category",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "ship_spare_parts_catalogue.csv",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "compatible engine",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "ship_spare_parts_catalogue.csv",
+        "supplier_information.pdf",
+        "procurement_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer...",
+        "Source CSV: ship_spare_parts_catalogue.csv | Columns: part_code, part_name, system_category, compatible_engine, material_spec, unit_price_usd, min_order_qty, lead_time_days, prefer..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Custom legal contract negotiation or sign-off",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Live weather forecasts or meteorological routing",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "live ERP warehouse stock counts, crew payroll, supplier bank details, and unlisted vendor approvals",
+      "status": "supported",
+      "confidence": 0.882,
+      "supporting_documents": [
+        "procurement_policy.pdf",
+        "supplier_information.pdf"
+      ],
+      "evidence_snippets": [
+        "with verbal + email confirmation from the Fleet Director. - Air-freight dispatch must be booked within 12 hours using the nearest port hub listed in supplier_information.pdf. 4. Ex...",
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO Approved Maritime Spare Parts Supplier Directory (Document ID: PROC-SUP-01) (Page 1) ===============================================..."
+      ],
+      "gaps": ""
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "procurement_policy.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "Approval Thresholds and Competitive Bidding",
+        "Class Certification and Traceability",
+        "Emergency Requisition Protocol",
+        "Excluded Information",
+        "fleet",
+        "procurement",
+        "competitive",
+        "tier"
+      ],
+      "supported_requirements_count": 8
+    },
+    {
+      "filename": "ship_spare_parts_catalogue.csv",
+      "chunk_count": 20,
+      "topics_covered": [
+        "part code",
+        "part name",
+        "system category",
+        "compatible engine",
+        "material spec",
+        "unit price usd",
+        "min order qty",
+        "lead time days"
+      ],
+      "supported_requirements_count": 8
+    },
+    {
+      "filename": "supplier_information.pdf",
+      "chunk_count": 6,
+      "topics_covered": [
+        "warranty",
+        "payment",
+        "days",
+        "months",
+        "sup-",
+        "specialties",
+        "terms",
+        "port"
+      ],
+      "supported_requirements_count": 7
+    }
+  ],
+  "unsupported_topics": [
+    "Custom legal contract negotiation or sign-off",
+    "Live weather forecasts or meteorological routing"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (2): Custom legal contract negotiation or sign-off, Live weather forecasts or meteorological routing. Partially supported topics requiring careful evidence boundaries (1): specifications."
+}

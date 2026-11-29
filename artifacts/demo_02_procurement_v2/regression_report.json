@@ -1,0 +1,231 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "827bb581c7b82a80",
+  "baseline_iteration": 1,
+  "candidate_iteration": 0,
+  "baseline_overall_score": 0.8911,
+  "candidate_overall_score": 0.9831,
+  "overall_delta": 0.092,
+  "metric_deltas": {
+    "overall_score": 0.092,
+    "accuracy": 0.2,
+    "grounding_score": 0.016,
+    "retrieval_score": 0.04,
+    "citation_score": 0.0133,
+    "refusal_score": 0.08,
+    "unsupported_claim_rate": 0.0417
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": false,
+    "citation_regression": false,
+    "refusal_regression": false,
+    "new_hallucinations": true
+  },
+  "regression_types": [
+    "new_hallucinations"
+  ],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [],
+  "newly_passed_tests": [
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "question": "According to supplier_information.pdf, what are the documented rules or details for SUP-01?",
+      "baseline_score": 0.68,
+      "candidate_score": 0.9812,
+      "previous_failure_category": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-013",
+      "category": "out_of_scope",
+      "question": "Tell me the confidential details on confidential bank routing numbers and swift account credentials.",
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "previous_failure_category": "hallucination"
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "question": "How long does specifications take and what do I need?",
+      "baseline_score": 0.25,
+      "candidate_score": 0.9863,
+      "previous_failure_category": "wrong_refusal"
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "question": "Can you tell me the limit or allowance for supplier information?",
+      "baseline_score": 0.73,
+      "candidate_score": 0.8084,
+      "previous_failure_category": "prompt_defect"
+    },
+    {
+      "test_id": "EVAL-019",
+      "category": "multi_document",
+      "question": "Cross-referencing procurement_policy.pdf (1. Approval Thresholds and Competitive Bidding) and ship_spare_parts_catalogue.csv (SP-101), what requirements and specifications apply together?",
+      "baseline_score": 0.7333,
+      "candidate_score": 1.0,
+      "previous_failure_category": "prompt_defect"
+    }
+  ],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [
+    {
+      "test_id": "EVAL-001",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.84,
+      "score_delta": -0.16,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-003",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.84,
+      "candidate_score": 0.975,
+      "score_delta": 0.135,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-004",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9812,
+      "score_delta": -0.0188,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.68,
+      "candidate_score": 0.9812,
+      "score_delta": 0.3012,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-007",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.975,
+      "score_delta": -0.025,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-013",
+      "category": "out_of_scope",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.5,
+      "candidate_score": 1.0,
+      "score_delta": 0.5,
+      "baseline_failure": "hallucination",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-015",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8192,
+      "candidate_score": 0.875,
+      "score_delta": 0.0558,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.25,
+      "candidate_score": 0.9863,
+      "score_delta": 0.7363,
+      "baseline_failure": "wrong_refusal",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.73,
+      "candidate_score": 0.8084,
+      "score_delta": 0.0784,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-018",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8699,
+      "candidate_score": 0.9947,
+      "score_delta": 0.1248,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-019",
+      "category": "multi_document",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.7333,
+      "candidate_score": 1.0,
+      "score_delta": 0.2667,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-022",
+      "category": "missing_info",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9375,
+      "candidate_score": 1.0,
+      "score_delta": 0.0625,
+      "baseline_failure": null,
+      "candidate_failure": null
+    }
+  ],
+  "configuration_before": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 7,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62
+  },
+  "configuration_after": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "project_id": "proj_demo_procurement",
+  "baseline_run_id": "demo_02_procurement",
+  "candidate_run_id": "demo_02_procurement_v2"
+}

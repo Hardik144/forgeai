@@ -1,0 +1,77 @@
+[
+  {
+    "iteration": 0,
+    "total_tests": 25,
+    "passed_tests": 19,
+    "failed_tests": 6,
+    "accuracy": 0.76,
+    "grounding_score": 0.9707,
+    "refusal_score": 0.92,
+    "citation_score": 0.92,
+    "retrieval_score": 0.88,
+    "overall_score": 0.8727,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 4,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "category_pass_rates": {
+      "answerable": 0.8889,
+      "out_of_scope": 0.8,
+      "ambiguous": 0.5,
+      "multi_document": 0.3333,
+      "missing_info": 1.0
+    }
+  },
+  {
+    "iteration": 1,
+    "total_tests": 25,
+    "passed_tests": 20,
+    "failed_tests": 5,
+    "accuracy": 0.8,
+    "grounding_score": 0.9723,
+    "refusal_score": 0.92,
+    "citation_score": 0.92,
+    "retrieval_score": 0.92,
+    "overall_score": 0.8911,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 3,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "category_pass_rates": {
+      "answerable": 0.8889,
+      "out_of_scope": 0.8,
+      "ambiguous": 0.5,
+      "multi_document": 0.6667,
+      "missing_info": 1.0
+    }
+  },
+  {
+    "iteration": 2,
+    "total_tests": 25,
+    "passed_tests": 19,
+    "failed_tests": 6,
+    "accuracy": 0.76,
+    "grounding_score": 0.9723,
+    "refusal_score": 0.92,
+    "citation_score": 0.92,
+    "retrieval_score": 0.9,
+    "overall_score": 0.8751,
+    "failure_distribution": {
+      "retrieval_miss": 0,
+      "prompt_defect": 4,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "category_pass_rates": {
+      "answerable": 0.8889,
+      "out_of_scope": 0.8,
+      "ambiguous": 0.5,
+      "multi_document": 0.3333,
+      "missing_info": 1.0
+    }
+  }
+]
