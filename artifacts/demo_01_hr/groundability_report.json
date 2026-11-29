@@ -1,0 +1,292 @@
+{
+  "run_id": "demo_01_hr",
+  "created_at": "2026-11-25T16:31:58.367706+00:00",
+  "overall_groundability_score": 0.9679,
+  "supported_count": 14,
+  "partially_supported_count": 1,
+  "unsupported_count": 3,
+  "items": [
+    {
+      "requirement": "employee questions about HR policies",
+      "status": "partially_supported",
+      "confidence": 0.525,
+      "supporting_documents": [
+        "hr_holiday_policy.pdf",
+        "hr_leave_policy.pdf",
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "o the 10 fixed holidays, permanent employees receive 2 Optional Floating Holidays per calendar year, selectable with 7 calendar days' advance notice. Floating holidays cannot be ca...",
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Leave Policy (Document ID: HR-POL-01) (Page 2) ============================================================== 4. Unpaid Leave and..."
+      ],
+      "gaps": "Partial keyword/topic evidence exists, but specific rules or edge cases may be incomplete."
+    },
+    {
+      "requirement": "leave",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf",
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "core collaboration hours (10:30 AM to 04:00 PM) are maintained. Employees must log daily attendance in the biometric or SSO attendance portal before 11:00 AM. 2. Late Arrivals and ...",
+        "o the 10 fixed holidays, permanent employees receive 2 Optional Floating Holidays per calendar year, selectable with 7 calendar days' advance notice. Floating holidays cannot be ca..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "attendance",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 1) =====================================================...",
+        "core collaboration hours (10:30 AM to 04:00 PM) are maintained. Employees must log daily attendance in the biometric or SSO attendance portal before 11:00 AM. 2. Late Arrivals and ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "holidays",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_holiday_policy.pdf",
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Public Holiday Policy 2026 (Document ID: HR-POL-03) (Page 1) ============================================================== 1. Fi...",
+        "iday) - International Workers' Day: May 1, 2026 (Friday) - Mid-Year Company Day: July 3, 2026 (Friday) - Independence Day: August 15, 2026 (Saturday ? observed on August 14, 2026 F..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "workplace regulations",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 1) =====================================================...",
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 2) =====================================================..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "1. Standard Working Hours and Core Window",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 1) =====================================================...",
+        "core collaboration hours (10:30 AM to 04:00 PM) are maintained. Employees must log daily attendance in the biometric or SSO attendance portal before 11:00 AM. 2. Late Arrivals and ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Late Arrivals and Half-Day Deductions",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "core collaboration hours (10:30 AM to 04:00 PM) are maintained. Employees must log daily attendance in the biometric or SSO attendance portal before 11:00 AM. 2. Late Arrivals and ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "3. Hybrid Work and Remote Attendance",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 2) =====================================================...",
+        "M) and log remote status in the attendance portal. 4. Overtime and Public Holiday Duty Non-exempt staff required by management to work on an official public holiday (listed in hr_h..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "4. Overtime and Public Holiday Duty",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Attendance & Workplace Regulations Policy (Document ID: HR-POL-02) (Page 2) =====================================================...",
+        "M) and log remote status in the attendance portal. 4. Overtime and Public Holiday Duty Non-exempt staff required by management to work on an official public holiday (listed in hr_h..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Optional Floating Holidays",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI DEMO HR Public Holiday Policy 2026 (Document ID: HR-POL-03) (Page 1) ============================================================== 1. Fi...",
+        "iday) - International Workers' Day: May 1, 2026 (Friday) - Mid-Year Company Day: July 3, 2026 (Friday) - Independence Day: August 15, 2026 (Saturday ? observed on August 14, 2026 F..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "3. Sandwich Rule and Weekend Observance",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "o the 10 fixed holidays, permanent employees receive 2 Optional Floating Holidays per calendar year, selectable with 7 calendar days' advance notice. Floating holidays cannot be ca..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "1. Annual Earned Leave",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf",
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "core collaboration hours (10:30 AM to 04:00 PM) are maintained. Employees must log daily attendance in the biometric or SSO attendance portal before 11:00 AM. 2. Late Arrivals and ...",
+        "o the 10 fixed holidays, permanent employees receive 2 Optional Floating Holidays per calendar year, selectable with 7 calendar days' advance notice. Floating holidays cannot be ca..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Sick and Medical Leave",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_leave_policy.pdf",
+        "hr_attendance_policy.pdf",
+        "hr_holiday_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "ve days may be carried forward to the next calendar year; any balance above 10 days lapses on December 31 unless approved in writing by the Department Head. Leave requests exceedin...",
+        "ve days require manager notification before 10:00 AM local time. Sick leave of 3 or more consecutive days requires a registered medical practitioner's fitness certificate uploaded ..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "3. Parental and Bereavement Leave",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "ve days require manager notification before 10:00 AM local time. Sick leave of 3 or more consecutive days requires a registered medical practitioner's fitness certificate uploaded ...",
+        ". Bereavement Leave grants up to 5 paid working days for immediate family members."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Confidential individual employee personal records",
+      "status": "supported",
+      "confidence": 0.937,
+      "supporting_documents": [
+        "hr_leave_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "only upon formal separation. Notice period overlap: Annual leave taken during an employee's resignation notice period extends the last working day on a one-for-one basis unless wai..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Live external stock or real-time erp inventory",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Custom legal contract negotiation or sign-off",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Live weather forecasts or meteorological routing",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "hr_attendance_policy.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "Standard Working Hours and Core Window",
+        "Late Arrivals and Half-Day Deductions",
+        "Hybrid Work and Remote Attendance",
+        "Overtime and Public Holiday Duty",
+        "attendance",
+        "hours",
+        "workplace",
+        "regulations"
+      ],
+      "supported_requirements_count": 11
+    },
+    {
+      "filename": "hr_holiday_policy.pdf",
+      "chunk_count": 4,
+      "topics_covered": [
+        "Optional Floating Holidays",
+        "Sandwich Rule and Weekend Observance",
+        "holiday",
+        "holidays",
+        "friday",
+        "public",
+        "fixed",
+        "company"
+      ],
+      "supported_requirements_count": 10
+    },
+    {
+      "filename": "hr_leave_policy.pdf",
+      "chunk_count": 6,
+      "topics_covered": [
+        "Annual Earned Leave",
+        "Sick and Medical Leave",
+        "Parental and Bereavement Leave",
+        "Unpaid Leave and Leave Encashment",
+        "Scope Exclusion",
+        "leave",
+        "days",
+        "annual"
+      ],
+      "supported_requirements_count": 7
+    }
+  ],
+  "unsupported_topics": [
+    "Live external stock or real-time erp inventory",
+    "Custom legal contract negotiation or sign-off",
+    "Live weather forecasts or meteorological routing"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (3): Live external stock or real-time erp inventory, Custom legal contract negotiation or sign-off, Live weather forecasts or meteorological routing. Partially supported topics requiring careful evidence boundaries (1): employee questions about HR policies."
+}

@@ -1,0 +1,155 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "e7c79d389233fa78",
+  "baseline_iteration": 1,
+  "candidate_iteration": 0,
+  "baseline_overall_score": 0.962,
+  "candidate_overall_score": 0.98,
+  "overall_delta": 0.018,
+  "metric_deltas": {
+    "overall_score": 0.018,
+    "accuracy": 0.04,
+    "grounding_score": 0.0399,
+    "retrieval_score": -0.06,
+    "citation_score": 0.0,
+    "refusal_score": 0.0,
+    "unsupported_claim_rate": 0.0
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": true,
+    "citation_regression": false,
+    "refusal_regression": false,
+    "new_hallucinations": false
+  },
+  "regression_types": [
+    "retrieval_regression"
+  ],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [],
+  "newly_passed_tests": [
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "question": "Can you tell me the limit or allowance for attendance?",
+      "baseline_score": 0.655,
+      "candidate_score": 0.8938,
+      "previous_failure_category": "prompt_defect"
+    }
+  ],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [
+    {
+      "test_id": "EVAL-003",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.92,
+      "candidate_score": 0.9812,
+      "score_delta": 0.0612,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-009",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.92,
+      "candidate_score": 1.0,
+      "score_delta": 0.08,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-015",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8828,
+      "candidate_score": 0.875,
+      "score_delta": -0.0078,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.7911,
+      "candidate_score": 0.75,
+      "score_delta": -0.0411,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.655,
+      "candidate_score": 0.8938,
+      "score_delta": 0.2388,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-018",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9768,
+      "candidate_score": 1.0,
+      "score_delta": 0.0232,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-022",
+      "category": "missing_info",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9375,
+      "candidate_score": 1.0,
+      "score_delta": 0.0625,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-025",
+      "category": "missing_info",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9375,
+      "candidate_score": 1.0,
+      "score_delta": 0.0625,
+      "baseline_failure": null,
+      "candidate_failure": null
+    }
+  ],
+  "configuration_before": {
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "top_k": 10,
+    "similarity_threshold": 0.12,
+    "hybrid_lexical_weight": 0.55
+  },
+  "configuration_after": {
+    "chunk_size": 500,
+    "chunk_overlap": 100,
+    "top_k": 4,
+    "similarity_threshold": 0.12,
+    "hybrid_lexical_weight": 0.55,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "project_id": "proj_demo_hr",
+  "baseline_run_id": "demo_01_hr",
+  "candidate_run_id": "demo_01_hr_v2"
+}
