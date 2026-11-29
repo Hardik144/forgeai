@@ -1,0 +1,9 @@
+sku,product_name,warranty_months,replacement_sla_days,return_eligible_days,restocking_fee_pct,support_tier
+PRD-201,ProDock Thunderbolt 4 Hub,24,3,30,0,Standard
+PRD-202,AeroLink Wi-Fi 7 Mesh Router,36,2,30,10,Enterprise
+PRD-203,KeyForge Mechanical Keyboard,12,5,30,0,Standard
+PRD-204,VoltGuard 1500VA UPS,36,2,30,15,Enterprise
+PRD-205,ClearView 4K Webcam,24,4,30,0,Standard
+PRD-206,NetSwitch 24-Port PoE+,36,2,30,10,Enterprise
+PRD-207,SoundBar Studio DAC,12,5,14,10,Standard
+PRD-208,VaultDrive 4TB NVMe Enclosure,24,3,30,0,Standard

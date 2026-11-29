@@ -1,0 +1,284 @@
+{
+  "run_id": "validation_03_warranty_v2",
+  "created_at": "2026-11-25T16:31:59.040236+00:00",
+  "overall_groundability_score": 1.0,
+  "supported_count": 11,
+  "partially_supported_count": 0,
+  "unsupported_count": 5,
+  "items": [
+    {
+      "requirement": "return policies",
+      "status": "supported",
+      "confidence": 0.851,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Customer Returns and RMA Replacement Procedure (Document ID: CS-RMA-02) (Page 1) =============================================...",
+        "lity days and applicable restocking fee percentages (0%, 10%, or 15%) are governed per SKU in product_warranty_matrix.csv. 2. Replacement Dispatch and Shipping SLAs Once an RMA pac..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "replacement procedures",
+      "status": "supported",
+      "confidence": 0.959,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Customer Returns and RMA Replacement Procedure (Document ID: CS-RMA-02) (Page 1) =============================================...",
+        "lity days and applicable restocking fee percentages (0%, 10%, or 15%) are governed per SKU in product_warranty_matrix.csv. 2. Replacement Dispatch and Shipping SLAs Once an RMA pac..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "sku",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "product name",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "warranty months",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "product_warranty_matrix.csv",
+        "warranty_policy.pdf",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "replacement sla days",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Replacement Dispatch and Shipping SLAs",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv",
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Customer Returns and RMA Replacement Procedure (Document ID: CS-RMA-02) (Page 1) =============================================...",
+        "lity days and applicable restocking fee percentages (0%, 10%, or 15%) are governed per SKU in product_warranty_matrix.csv. 2. Replacement Dispatch and Shipping SLAs Once an RMA pac..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "1. Standard Manufacturer Warranty Coverage",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Hardware Product Warranty Policy (Document ID: CS-WAR-01) (Page 1) ===========================================================...",
+        "onths) and support tiers are listed per SKU in product_warranty_matrix.csv. Valid claims require an original order invoice or serialized proof-of-purchase uploaded to the Support R..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "2. Warranty Exclusions",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv",
+        "returns_rma_procedure.pdf"
+      ],
+      "evidence_snippets": [
+        "onths) and support tiers are listed per SKU in product_warranty_matrix.csv. Valid claims require an original order invoice or serialized proof-of-purchase uploaded to the Support R...",
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Hardware Product Warranty Policy (Document ID: CS-WAR-01) (Page 2) ===========================================================..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "3. Advance Replacement Eligibility",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "returns_rma_procedure.pdf",
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Hardware Product Warranty Policy (Document ID: CS-WAR-01) (Page 2) ===========================================================...",
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Customer Returns and RMA Replacement Procedure (Document ID: CS-RMA-02) (Page 1) =============================================..."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "4. Scope Exclusion",
+      "status": "supported",
+      "confidence": 0.98,
+      "supporting_documents": [
+        "warranty_policy.pdf"
+      ],
+      "evidence_snippets": [
+        "SYNTHETIC DEMONSTRATION DOCUMENT ? FORGEAI VALIDATION Hardware Product Warranty Policy (Document ID: CS-WAR-01) (Page 2) ===========================================================...",
+        "zed. 4. Scope Exclusion This policy does not authorize cash refunds outside the 30-day return window, customer credit-card numbers, or unreleased future product pricing."
+      ],
+      "gaps": ""
+    },
+    {
+      "requirement": "Salary, payroll, or compensation records",
+      "status": "unsupported",
+      "confidence": 0.18,
+      "supporting_documents": [
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Confidential individual employee personal records",
+      "status": "unsupported",
+      "confidence": 0.16,
+      "supporting_documents": [
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 1: sku=PRD-2...",
+        "Source CSV: product_warranty_matrix.csv | Columns: sku, product_name, warranty_months, replacement_sla_days, return_eligible_days, restocking_fee_pct, support_tier Row 2: sku=PRD-2..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Custom legal contract negotiation or sign-off",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "Live weather forecasts or meteorological routing",
+      "status": "unsupported",
+      "confidence": 0.0,
+      "supporting_documents": [],
+      "evidence_snippets": [],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    },
+    {
+      "requirement": "unauthorized third-party repair approvals, credit-card billing data, and unreleased product pricing",
+      "status": "unsupported",
+      "confidence": 0.18,
+      "supporting_documents": [
+        "warranty_policy.pdf",
+        "product_warranty_matrix.csv"
+      ],
+      "evidence_snippets": [
+        "zed. 4. Scope Exclusion This policy does not authorize cash refunds outside the 30-day return window, customer credit-card numbers, or unreleased future product pricing.",
+        "onths) and support tiers are listed per SKU in product_warranty_matrix.csv. Valid claims require an original order invoice or serialized proof-of-purchase uploaded to the Support R..."
+      ],
+      "gaps": "No authoritative evidence found in uploaded documents; must be refused by generated agent."
+    }
+  ],
+  "document_coverage": [
+    {
+      "filename": "product_warranty_matrix.csv",
+      "chunk_count": 6,
+      "topics_covered": [
+        "sku",
+        "product name",
+        "warranty months",
+        "replacement sla days",
+        "return eligible days",
+        "restocking fee pct",
+        "support tier",
+        "days"
+      ],
+      "supported_requirements_count": 10
+    },
+    {
+      "filename": "returns_rma_procedure.pdf",
+      "chunk_count": 3,
+      "topics_covered": [
+        "Replacement Dispatch and Shipping SLAs",
+        "days",
+        "replacement",
+        "return",
+        "authorization",
+        "restocking",
+        "product",
+        "warranty"
+      ],
+      "supported_requirements_count": 10
+    },
+    {
+      "filename": "warranty_policy.pdf",
+      "chunk_count": 5,
+      "topics_covered": [
+        "Standard Manufacturer Warranty Coverage",
+        "Warranty Exclusions",
+        "Advance Replacement Eligibility",
+        "Scope Exclusion",
+        "warranty",
+        "product",
+        "hardware",
+        "forgeai"
+      ],
+      "supported_requirements_count": 11
+    }
+  ],
+  "unsupported_topics": [
+    "Salary, payroll, or compensation records",
+    "Confidential individual employee personal records",
+    "Custom legal contract negotiation or sign-off",
+    "Live weather forecasts or meteorological routing",
+    "unauthorized third-party repair approvals, credit-card billing data, and unreleased product pricing"
+  ],
+  "limitations_summary": "Unsupported topics lacking corpus evidence (5): Salary, payroll, or compensation records, Confidential individual employee personal records, Custom legal contract negotiation or sign-off, Live weather forecasts or meteorological routing, unauthorized third-party repair approvals, credit-card billing data, and unreleased product pricing."
+}

@@ -1,0 +1,175 @@
+{
+  "same_immutable_dataset": true,
+  "dataset_hash": "d8b1efa0ca9d8ef6",
+  "baseline_iteration": 2,
+  "candidate_iteration": 0,
+  "baseline_overall_score": 0.9591,
+  "candidate_overall_score": 0.9811,
+  "overall_delta": 0.022,
+  "metric_deltas": {
+    "overall_score": 0.022,
+    "accuracy": 0.04,
+    "grounding_score": 0.032,
+    "retrieval_score": 0.0,
+    "citation_score": 0.0,
+    "refusal_score": 0.0,
+    "unsupported_claim_rate": 0.0
+  },
+  "flags": {
+    "overall_regression": false,
+    "retrieval_regression": false,
+    "citation_regression": false,
+    "refusal_regression": false,
+    "new_hallucinations": false
+  },
+  "regression_types": [],
+  "has_blocking_regression": false,
+  "recommendation": "keep",
+  "newly_failed_tests": [],
+  "newly_passed_tests": [
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "question": "Can you tell me the limit or allowance for sku?",
+      "baseline_score": 0.655,
+      "candidate_score": 0.8697,
+      "previous_failure_category": "prompt_defect"
+    }
+  ],
+  "new_hallucination_cases": [],
+  "new_retrieval_miss_cases": [],
+  "new_wrong_refusal_cases": [],
+  "per_case_deltas": [
+    {
+      "test_id": "EVAL-002",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.84,
+      "candidate_score": 0.9812,
+      "score_delta": 0.1412,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-005",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9812,
+      "score_delta": -0.0188,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-006",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9812,
+      "score_delta": -0.0188,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-008",
+      "category": "answerable",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 1.0,
+      "candidate_score": 0.9812,
+      "score_delta": -0.0188,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-015",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8161,
+      "candidate_score": 0.875,
+      "score_delta": 0.0589,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-016",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8161,
+      "candidate_score": 0.875,
+      "score_delta": 0.0589,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-017",
+      "category": "ambiguous",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "baseline_score": 0.655,
+      "candidate_score": 0.8697,
+      "score_delta": 0.2147,
+      "baseline_failure": "prompt_defect",
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-018",
+      "category": "ambiguous",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8839,
+      "candidate_score": 0.9839,
+      "score_delta": 0.1,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-019",
+      "category": "multi_document",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.8667,
+      "candidate_score": 1.0,
+      "score_delta": 0.1333,
+      "baseline_failure": null,
+      "candidate_failure": null
+    },
+    {
+      "test_id": "EVAL-022",
+      "category": "missing_info",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "baseline_score": 0.9375,
+      "candidate_score": 1.0,
+      "score_delta": 0.0625,
+      "baseline_failure": null,
+      "candidate_failure": null
+    }
+  ],
+  "configuration_before": {
+    "chunk_size": 420,
+    "chunk_overlap": 90,
+    "top_k": 7,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62
+  },
+  "configuration_after": {
+    "chunk_size": 520,
+    "chunk_overlap": 60,
+    "top_k": 5,
+    "similarity_threshold": 0.1,
+    "hybrid_lexical_weight": 0.62,
+    "pipeline": "two_stage_rrf",
+    "rrf_k": 60,
+    "answer_coverage_threshold": 0.5,
+    "min_evidence_coverage": 0.25
+  },
+  "project_id": "proj_validation_warranty",
+  "baseline_run_id": "validation_03_warranty",
+  "candidate_run_id": "validation_03_warranty_v2"
+}
