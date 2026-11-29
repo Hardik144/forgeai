@@ -11,6 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from backend.api.platform_routes import platform_router
 from backend.core.logging_config import get_logger
 from backend.db.database import init_db
+from backend.services.platform_service import get_platform_service
 
 logger = get_logger("forgeai.api")
 
@@ -18,6 +19,7 @@ logger = get_logger("forgeai.api")
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     init_db()
+    get_platform_service().seed_committed_demos_if_empty()
     logger.info("ForgeAI SQLite database initialized and FastAPI platform ready.")
     yield
 

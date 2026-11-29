@@ -1808,6 +1808,229 @@ class PlatformService:
             "created_at": ev.created_at.isoformat(),
         }
 
+    def seed_committed_demos_if_empty(self) -> int:
+        """Fast-import committed demo runs into an empty database (e.g. fresh Render spin-up)."""
+        with self.SessionLocal() as db:
+            if db.query(Project).count() > 0:
+                return 0
+
+        settings = get_settings()
+        demos = [
+            (
+                "proj_demo_hr",
+                "HR Policy Assistant (Demo 1)",
+                "HR Policies",
+                "I need an assistant that answers employee questions about HR policies, leave, attendance, holidays and workplace regulations.",
+                "demo_01_hr_v2",
+            ),
+            (
+                "proj_demo_procurement",
+                "Ship-Spares Procurement Assistant (Demo 2)",
+                "Marine Procurement",
+                "I need an assistant that helps procurement staff identify ship spare parts, check specifications and understand supplier information.",
+                "demo_02_procurement_v2",
+            ),
+            (
+                "proj_validation_warranty",
+                "Warranty & Returns Support (Unseen Validation 3)",
+                "Product Warranties",
+                "I need a customer support assistant that answers questions about product warranties, return policies and replacement procedures.",
+                "validation_03_warranty_v2",
+            ),
+        ]
+
+        seeded = 0
+        for project_id, name, domain, brief, run_id in demos:
+            art_dir = settings.artifacts_dir / run_id
+            if not art_dir.exists():
+                continue
+            docs_src = art_dir / "documents"
+            docs_dst = self._docs_dir(project_id)
+            run_dir = self._run_dir(project_id, run_id)
+            index_dir = art_dir / "chroma_index"
+
+            # Copy committed run artifacts into isolated project run_dir
+            for item in art_dir.iterdir():
+                if item.is_file():
+                    shutil.copy2(item, run_dir / item.name)
+
+            with self.SessionLocal() as db:
+                db.add(
+                    Project(
+                        id=project_id,
+                        name=name,
+                        business_brief=brief,
+                        domain=domain,
+                        description=brief,
+                    )
+                )
+
+                if docs_src.exists():
+                    for doc_file in sorted(docs_src.iterdir()):
+                        if not doc_file.is_file():
+                            continue
+                        dst_file = docs_dst / doc_file.name
+                        shutil.copy2(doc_file, dst_file)
+                        ext = doc_file.suffix.lower()
+                        db.add(
+                            Document(
+                                id=f"doc_{project_id}_{doc_file.stem}",
+                                project_id=project_id,
+                                filename=doc_file.name,
+                                safe_filename=doc_file.name,
+                                file_path=str(dst_file),
+                                extension=ext,
+                                mime_type="text/csv" if ext == ".csv" else "application/pdf",
+                                size_bytes=doc_file.stat().st_size,
+                                page_count=1,
+                                row_count=0,
+                                chunk_count=8,
+                                status="processed",
+                                indexing_status="indexed",
+                                is_synthetic=True,
+                            )
+                        )
+
+                req_file = art_dir / "requirements.json"
+                gr_file = art_dir / "groundability_report.json"
+                if req_file.exists():
+                    db.add(
+                        RequirementsRecord(
+                            id=f"req_{project_id}",
+                            project_id=project_id,
+                            run_id=run_id,
+                            requirements_json=req_file.read_text(encoding="utf-8"),
+                            groundability_json=gr_file.read_text(encoding="utf-8") if gr_file.exists() else "{}",
+                        )
+                    )
+
+                final_file = art_dir / "final_report.json"
+                final_data = json.loads(final_file.read_text(encoding="utf-8")) if final_file.exists() else {}
+                opt_file = art_dir / "optimization_log.json"
+                opt_data = json.loads(opt_file.read_text(encoding="utf-8")) if opt_file.exists() else {}
+                scorecards = opt_data.get("scorecards") or []
+                best_iter = int(opt_data.get("best_iteration", 0) or 0)
+                best_sc = next((s for s in scorecards if s.get("iteration") == best_iter), scorecards[0] if scorecards else {})
+
+                db.add(
+                    FactoryRun(
+                        id=run_id,
+                        project_id=project_id,
+                        status="completed",
+                        current_stage="completed",
+                        execution_mode=str(final_data.get("execution_mode", "deterministic_fallback")),
+                        configured_provider=settings.llm_provider,
+                        active_provider="none",
+                        initial_score=opt_data.get("initial_score", best_sc.get("overall_score")),
+                        best_score=opt_data.get("best_score", best_sc.get("overall_score")),
+                        best_iteration=best_iter,
+                        iterations_executed=int(opt_data.get("iterations_executed", len(scorecards)) or 1),
+                        eval_total=int(best_sc.get("total_tests", 25) or 25),
+                        eval_passed=int(best_sc.get("passed_tests", 25) or 25),
+                        eval_failed=int(best_sc.get("failed_tests", 0) or 0),
+                        readiness_status=str(final_data.get("readiness_status", "Ready")),
+                        artifact_dir=str(run_dir),
+                        index_dir=str(index_dir if index_dir.exists() else self._indexes_dir(project_id, run_id)),
+                        started_at=_utc_now(),
+                        completed_at=_utc_now(),
+                    )
+                )
+
+                ag_file = art_dir / "agent_definition.json"
+                if ag_file.exists():
+                    ag_raw = ag_file.read_text(encoding="utf-8")
+                    ag_data = json.loads(ag_raw)
+                    db.add(
+                        AgentDefinitionRecord(
+                            id=f"ag_{run_id}",
+                            project_id=project_id,
+                            run_id=run_id,
+                            version=int(ag_data.get("version", 0) or 0),
+                            agent_name=str(ag_data.get("agent_name", name)),
+                            definition_json=ag_raw,
+                        )
+                    )
+
+                ds_file = art_dir / "eval_dataset.json"
+                if ds_file.exists():
+                    ds_data = json.loads(ds_file.read_text(encoding="utf-8"))
+                    for c in ds_data.get("cases", []):
+                        db.add(
+                            EvaluationCaseRecord(
+                                id=f"{run_id}_{c['test_id']}",
+                                run_id=run_id,
+                                test_id=c["test_id"],
+                                category=c["category"],
+                                question=c["question"],
+                                expected_behavior=c.get("expected_behavior", "answer"),
+                                expected_facts_json=json.dumps(c.get("expected_facts", [])),
+                                expected_sources_json=json.dumps(c.get("expected_sources", [])),
+                                evaluation_criteria=c.get("evaluation_criteria", ""),
+                            )
+                        )
+
+                for sc in scorecards:
+                    it = int(sc.get("iteration", 0))
+                    for res in sc.get("results", []):
+                        db.add(
+                            EvaluationResultRecord(
+                                id=f"{run_id}_i{it}_{res['test_id']}",
+                                run_id=run_id,
+                                iteration=it,
+                                test_id=res["test_id"],
+                                category=res["category"],
+                                passed=bool(res.get("passed", False)),
+                                composite_score=float(res.get("composite_score", 0.0)),
+                                answer_correctness=float(res.get("answer_correctness", 0.0)),
+                                grounding_score=float(res.get("grounding_score", 0.0)),
+                                citation_score=float(res.get("citation_score", 0.0)),
+                                refusal_score=float(res.get("refusal_score", 0.0)),
+                                retrieval_score=float(res.get("retrieval_score", 0.0)),
+                                agent_answer=str(res.get("agent_answer", "")),
+                                retrieved_sources_json=json.dumps(res.get("retrieved_sources", [])),
+                                cited_sources_json=json.dumps(res.get("cited_sources", [])),
+                                tools_used_json=json.dumps(res.get("tools_used", [])),
+                                refused=bool(res.get("refused", False)),
+                                failure_category=res.get("failure_category"),
+                                failure_reason=str(res.get("failure_reason", "")),
+                                judge_mode=str(res.get("judge_mode", "deterministic_hybrid")),
+                            )
+                        )
+
+                for log in opt_data.get("logs", []):
+                    db.add(
+                        OptimizationIterationRecord(
+                            id=f"{run_id}_opt_{log['iteration']}",
+                            run_id=run_id,
+                            iteration=int(log["iteration"]),
+                            failure_category=str(log.get("failure_category", "")),
+                            root_cause=str(log.get("root_cause", "")),
+                            failed_test_ids_json=json.dumps(log.get("failed_test_ids", [])),
+                            config_before_json=json.dumps(log.get("configuration_before", {})),
+                            config_after_json=json.dumps(log.get("configuration_after", {})),
+                            change_made=str(log.get("change_made", "")),
+                            reason=str(log.get("reason", "")),
+                            previous_score=float(log.get("previous_score", 0.0)),
+                            new_score=float(log.get("new_score", 0.0)),
+                            score_delta=float(log.get("score_delta", 0.0)),
+                            kept_change=bool(log.get("kept_change", True)),
+                        )
+                    )
+
+                db.add(
+                    RunEvent(
+                        run_id=run_id,
+                        project_id=project_id,
+                        stage="completed",
+                        level="info",
+                        message=f"Seeded committed run {run_id}.",
+                    )
+                )
+                db.commit()
+                seeded += 1
+                logger.info("Seeded committed demo project %s (%s)", project_id, run_id)
+        return seeded
+
 
 def get_platform_service() -> PlatformService:
     return PlatformService()
